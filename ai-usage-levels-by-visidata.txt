@@ -1,0 +1,12 @@
+# Recommended levels for AI usage.
+# Source: "Using AI to Contribute to Open Source", saulpw, https://www.visidata.org/blog/2026/ai/
+Level 0 (Human did not use AI at all)
+Level 1 (Human asked chatbot for ideas)
+Level 2 (Human coded with minor assists)
+Level 3 (Human coded; bots assisted non-trivially)
+Level 4 (Human coded; bots helped significantly)
+Level 5 (Bots coded; human understands completely)
+Level 6 (Bots coded; human understands mostly)
+Level 7 (Human specced; bots coded)
+Level 8 (Bots planned; human approved)
+Level 9 (Human fired-and-forgot)
